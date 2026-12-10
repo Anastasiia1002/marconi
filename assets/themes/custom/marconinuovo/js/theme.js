@@ -13,94 +13,24 @@
           $(this).closest('li').find('> .sub-menu').toggleClass('submenu-open');
         });
 
-      document.querySelectorAll('.riquadroservizio').forEach(riquadro => {
-        riquadro.addEventListener('mouseenter', () => {
-          const img = riquadro.querySelector('.servizio-img1');
-          if (img) {
-            img.src = "../../../../sites/default/files/dd0%201%281%29.png";
+      // Hover icons sit next to the idle icon. The old paths were resolved
+      // from the script file, so the browser requested them from the page URL
+      // and the picture broke after the pointer left.
+      ['.servizio-img1', '.servizio-img2', '.servizio-img3', '.servizio-img4', '.servizio-img5', '.servizio-img6'].forEach(selector => {
+        document.querySelectorAll('.riquadroservizio').forEach(riquadro => {
+          const img = riquadro.querySelector(selector);
+          if (!img || img.dataset.hoverBound) {
+            return;
           }
-        });
-
-        riquadro.addEventListener('mouseleave', () => {
-          const img = riquadro.querySelector('.servizio-img1');
-          if (img) {
-            img.src = "../../../../sites/default/files/dd0%201.png";
-          }
-        });
-      });
-      document.querySelectorAll('.riquadroservizio').forEach(riquadro => {
-        riquadro.addEventListener('mouseenter', () => {
-          const img = riquadro.querySelector('.servizio-img2');
-          if (img) {
-            img.src = "../../../../sites/default/files/cc0%201%281%29.png";
-          }
-        });
-
-        riquadro.addEventListener('mouseleave', () => {
-          const img = riquadro.querySelector('.servizio-img2');
-          if (img) {
-            img.src = "../../../../sites/default/files/cc0%201.png";
-          }
-        });
-      });
-      document.querySelectorAll('.riquadroservizio').forEach(riquadro => {
-        riquadro.addEventListener('mouseenter', () => {
-          const img = riquadro.querySelector('.servizio-img3');
-          if (img) {
-            img.src = "../../../../sites/default/files/x0%201%281%29.png";
-          }
-        });
-
-        riquadro.addEventListener('mouseleave', () => {
-          const img = riquadro.querySelector('.servizio-img3');
-          if (img) {
-            img.src = "../../../../sites/default/files/x0%201.png";
-          }
-        });
-      });
-      document.querySelectorAll('.riquadroservizio').forEach(riquadro => {
-        riquadro.addEventListener('mouseenter', () => {
-          const img = riquadro.querySelector('.servizio-img4');
-          if (img) {
-            img.src = "../../../../sites/default/files/ACQUA0%201%281%29.png";
-          }
-        });
-
-        riquadro.addEventListener('mouseleave', () => {
-          const img = riquadro.querySelector('.servizio-img4');
-          if (img) {
-            img.src = "../../../../sites/default/files/ACQUA0%201.png";
-          }
-        });
-      });
-      document.querySelectorAll('.riquadroservizio').forEach(riquadro => {
-        riquadro.addEventListener('mouseenter', () => {
-          const img = riquadro.querySelector('.servizio-img5');
-          if (img) {
-            img.src = "../../../../sites/default/files/ccx0%201%281%29.png";
-          }
-        });
-
-        riquadro.addEventListener('mouseleave', () => {
-          const img = riquadro.querySelector('.servizio-img5');
-          if (img) {
-            img.src = "../../../../sites/default/files/ccx0%201.png";
-          }
-        });
-      });
-      document.querySelectorAll('.riquadroservizio').forEach(riquadro => {
-        riquadro.addEventListener('mouseenter', () => {
-          const img = riquadro.querySelector('.servizio-img6');
-          if (img) {
-            img.src = "../../../../sites/default/files/Risorsa%2040%201%281%29.png";
-          }
-        });
-
-        riquadro.addEventListener('mouseleave', () => {
-          const img = riquadro.querySelector('.servizio-img6');
-          if (img) {
-            img.src = "../../../../sites/default/files/Risorsa%2040%201.png";
-          }
+          img.dataset.hoverBound = '1';
+          const idle = img.getAttribute('src');
+          const hover = idle.replace(/\.png(\?.*)?$/i, '%281%29.png$1');
+          riquadro.addEventListener('mouseenter', () => {
+            img.setAttribute('src', hover);
+          });
+          riquadro.addEventListener('mouseleave', () => {
+            img.setAttribute('src', idle);
+          });
         });
       });
 
