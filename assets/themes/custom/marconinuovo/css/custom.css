@@ -1,0 +1,176 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap");
+
+:root {
+  --fm-milk: #fbfaf7;
+  --fm-pearl: #f3f1ec;
+  --fm-ink: #2a3140;
+  --fm-steel: #4e7596;
+  --fm-line: #e3e0da;
+}
+
+body {
+  background: var(--fm-milk);
+  color: var(--fm-ink);
+  font-family: Manrope, ui-sans-serif, system-ui, sans-serif;
+}
+
+h1, .h1, h2, .h2, h3, .h3, h4, .h4,
+.testo3home h2,
+.testo2home h2,
+.column-content h2,
+.column-content h3,
+.tp-caption div {
+  font-family: "Instrument Serif", Georgia, serif !important;
+  font-weight: 400 !important;
+  letter-spacing: -0.02em;
+}
+
+p, li, a, label, input, textarea, select, button,
+.fway-navigation .fway_menu > li > a,
+.fway-navigation .sub-menu a {
+  font-family: Manrope, ui-sans-serif, system-ui, sans-serif;
+}
+
+.header-container,
+.header-home .header-container {
+  background: rgba(251, 250, 247, 0.94);
+  border-bottom: 1px solid var(--fm-line);
+}
+
+.fway-navigation .fway_menu > li > a {
+  color: var(--fm-ink) !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.04em;
+}
+
+.fway-navigation .fway_menu > li:hover > a,
+.fway-navigation .fway_menu > li > a:hover {
+  color: var(--fm-steel) !important;
+}
+
+.fway-navigation .sub-menu {
+  background: var(--fm-milk);
+  border: 1px solid var(--fm-line);
+  box-shadow: 0 18px 40px -28px rgba(42, 49, 64, 0.45);
+}
+
+.fway-navigation .sub-menu a {
+  color: var(--fm-ink) !important;
+}
+
+.fway-navigation .sub-menu a:hover {
+  color: var(--fm-steel) !important;
+}
+
+.tp-caption div {
+  color: #fff !important;
+}
+
+.blocco3home,
+.gbb-row[style*="background-color:#f9f9f9"],
+.gbb-row[style*="background-color: white"],
+.gbb-row[style*="background-color:white"] {
+  background-color: var(--fm-pearl) !important;
+}
+
+.blocco1home {
+  background-color: var(--fm-milk) !important;
+}
+
+.testo3home h2,
+.testo2home h2,
+.column-content h2,
+.riquadroservizio h4 {
+  color: var(--fm-ink);
+}
+
+.riquadroservizio a {
+  color: var(--fm-ink) !important;
+  border-color: var(--fm-ink) !important;
+  border-radius: 0;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 12px !important;
+}
+
+.riquadroservizio:hover {
+  background-color: var(--fm-ink) !important;
+}
+
+.riquadroservizio:hover h4,
+.riquadroservizio:hover .h4,
+.riquadroservizio:hover p {
+  color: #fff !important;
+}
+
+.riquadroservizio:hover a {
+  color: #fff !important;
+  background: var(--fm-steel) !important;
+  border-color: var(--fm-steel) !important;
+}
+
+.blocco5home,
+.footerintero,
+#copyright-container {
+  background-color: var(--fm-ink) !important;
+}
+
+.footerintero h3,
+.blocco5home h3,
+.blocco5home .h3,
+.footerintero p,
+#copyright-container,
+#copyright-container p,
+#copyright-container a {
+  color: #fff !important;
+}
+
+.column-content a,
+.breadcrumb a,
+#breadcrumb a {
+  color: var(--fm-steel);
+}
+
+.column-content .riquadroservizio a {
+  color: var(--fm-ink);
+}
+
+.footerintero .column-content a,
+.blocco5home .column-content a,
+.footerintero h3,
+.footerintero p {
+  color: #fff !important;
+}
+
+.form-text,
+.form-email,
+.form-textarea,
+select.form-select,
+input.form-text {
+  border: 0;
+  border-bottom: 1px solid var(--fm-line);
+  border-radius: 0;
+  background: transparent;
+  font-family: Manrope, sans-serif;
+}
+
+.form-text:focus,
+.form-email:focus,
+.form-textarea:focus {
+  border-color: var(--fm-steel);
+  outline: none;
+  box-shadow: 0 1px 0 0 var(--fm-steel);
+}
+
+.webform-button--submit,
+.form-actions .button,
+.form-submit {
+  background: var(--fm-ink) !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  color: #fff !important;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 12px !important;
+  padding: 0.9rem 1.4rem !important;
+}
