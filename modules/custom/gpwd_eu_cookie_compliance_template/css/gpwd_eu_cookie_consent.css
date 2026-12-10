@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+#sliding-popup {
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  background: rgba(0,0,0, .5);
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+@media (max-width: 575.98px) {
+  #sliding-popup {
+    width: 100vw;
+    height: 48vh;
+    position: fixed;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    background: none;
+  }
+}
+#sliding-popup #gpwd-cookie-consent-container.consent {
+  background: rgba(255, 255, 255, 0.95);
+  width: 35%;
+  border-radius: 10px;
+}
+@media (max-width: 575.98px) {
+  #sliding-popup #gpwd-cookie-consent-container.consent {
+    width: 90%;
+    border-radius: 25px;
+   
+  }
+}
+#sliding-popup #gpwd-cookie-consent-container.consent #popup-text-container{
+  display: flex;
+}
+
+#sliding-popup #gpwd-cookie-consent-container.consent #popup-text {
+
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px 35px;
+  color: black;
+  border-radius: 10px;
+}
+@media(max-width:1080px){
+#sliding-popup #gpwd-cookie-consent-container.consent #popup-text {
+
+  background: rgba(255, 255, 255, 0.95);
+  padding: 12px 25px;
+  color: black;
+  border-radius: 10px;
+}
+}
+
+
+#sliding-popup #gpwd-cookie-consent-container.consent #popup-text h2 {
+  color: black;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+}
+#sliding-popup #gpwd-cookie-consent-container.consent #popup-text p {
+  color: black;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  margin-top: 25px;
+}
+
+#sliding-popup #gpwd-cookie-consent-container.consent #eu-cookie-compliance-categories {
+  margin-top: 25px;
+}
+
+#sliding-popup #gpwd-cookie-consent-container.consent .eu-cookie-compliance-category {
+  display: flex;
+  justify-content: center;
+  padding-left: 30px;
+}
+#sliding-popup #gpwd-cookie-consent-container.consent .eu-cookie-compliance-category label{
+  color: black;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+}
+
+.btn.hidden {
+  display: none !important;
+}
+#eu-cookie-compliance-button .button {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+#gpwd-cookie-consent-container .btn {
+  padding: 5px;
+  margin-left: 15px;
+  font-size: 16px;
+}
+#gpwd-cookie-consent-container .btn-accetta {
+  background-color: white;
+  border-color: #80ED99;
+  font-size: 15px;
+  color: black;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  padding: 10px 30px;
+}
+#gpwd-cookie-consent-container .btn-rimuovi {
+  background-color: none;
+  border-color: none;
+  font-size: 15px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  color: black;
+  text-decoration: underline;
+}
+#gpwd-cookie-consent-container .btn-info {
+  background-color: #dfdfdf;
+  border-color: #dfdfdf;
+  margin-bottom: 20px;
+}
+#eu-cookie-compliance-categories {
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 575.98px) {
+  #gpwd-cookie-consent-container {
+    width: 90%;
+  }
+  #eu-cookie-compliance-categories {
+    display: flex;
+    justify-content: center;
+  }
+  #eu-cookie-compliance-button .button {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+  }
+  #gpwd-cookie-consent-container .btn {
+    padding: 5px;
+    font-size: 15px;
+    margin-left: 15px;
+  }
+  #gpwd-cookie-consent-buttons {
+    display: flex;
+    flex-direction: column;
+  }
+  #gpwd-cookie-consent-buttons button {
+    margin-top: 15px;
+  }
+
+
+
+}
+
+.btn-success{
+  background-color: #80ED99 !important;
+  border-color: #80ED99 !important;
+  color: #035616 !important;
+  font-size: 15px !important;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  padding: 10px 30px !important;
+}
+
+@media(max-width: 1080px){
+  #sliding-popup #gpwd-cookie-consent-container.consent #popup-text h2{
+    font-size: 16px !important;
+  }
+
+  #sliding-popup #gpwd-cookie-consent-container.consent #popup-text p{
+    font-size: 12px !important;
+  }
+
+  #sliding-popup #gpwd-cookie-consent-container.consent .eu-cookie-compliance-category label{
+    font-size: 14px !important;
+  }
+
+  .btn-success{
+    font-size: 14px !important;
+  }
+
+  #eu-cookie-compliance-button .button{
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  #sliding-popup{
+    bottom: 65px;
+  }
+}
