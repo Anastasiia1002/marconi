@@ -17,14 +17,14 @@
         riquadro.addEventListener('mouseenter', () => {
           const img = riquadro.querySelector('.servizio-img1');
           if (img) {
-            img.src = "/sites/default/files/dd0%201(1).png";
+            img.src = "/assets/sites/default/files/dd0%201(1).png";
           }
         });
 
         riquadro.addEventListener('mouseleave', () => {
           const img = riquadro.querySelector('.servizio-img1');
           if (img) {
-            img.src = "/sites/default/files/dd0%201.png";
+            img.src = "/assets/sites/default/files/dd0%201.png";
           }
         });
       });
@@ -32,14 +32,14 @@
         riquadro.addEventListener('mouseenter', () => {
           const img = riquadro.querySelector('.servizio-img2');
           if (img) {
-            img.src = "/sites/default/files/cc0%201(1).png";
+            img.src = "/assets/sites/default/files/cc0%201(1).png";
           }
         });
 
         riquadro.addEventListener('mouseleave', () => {
           const img = riquadro.querySelector('.servizio-img2');
           if (img) {
-            img.src = "/sites/default/files/cc0%201.png";
+            img.src = "/assets/sites/default/files/cc0%201.png";
           }
         });
       });
@@ -47,14 +47,14 @@
         riquadro.addEventListener('mouseenter', () => {
           const img = riquadro.querySelector('.servizio-img3');
           if (img) {
-            img.src = "/sites/default/files/x0%201(1).png";
+            img.src = "/assets/sites/default/files/x0%201(1).png";
           }
         });
 
         riquadro.addEventListener('mouseleave', () => {
           const img = riquadro.querySelector('.servizio-img3');
           if (img) {
-            img.src = "/sites/default/files/x0%201.png";
+            img.src = "/assets/sites/default/files/x0%201.png";
           }
         });
       });
@@ -62,14 +62,14 @@
         riquadro.addEventListener('mouseenter', () => {
           const img = riquadro.querySelector('.servizio-img4');
           if (img) {
-            img.src = "/sites/default/files/ACQUA0%201(1).png";
+            img.src = "/assets/sites/default/files/ACQUA0%201(1).png";
           }
         });
 
         riquadro.addEventListener('mouseleave', () => {
           const img = riquadro.querySelector('.servizio-img4');
           if (img) {
-            img.src = "/sites/default/files/ACQUA0%201.png";
+            img.src = "/assets/sites/default/files/ACQUA0%201.png";
           }
         });
       });
@@ -77,14 +77,14 @@
         riquadro.addEventListener('mouseenter', () => {
           const img = riquadro.querySelector('.servizio-img5');
           if (img) {
-            img.src = "/sites/default/files/ccx0%201(1).png";
+            img.src = "/assets/sites/default/files/ccx0%201(1).png";
           }
         });
 
         riquadro.addEventListener('mouseleave', () => {
           const img = riquadro.querySelector('.servizio-img5');
           if (img) {
-            img.src = "/sites/default/files/ccx0%201.png";
+            img.src = "/assets/sites/default/files/ccx0%201.png";
           }
         });
       });
@@ -92,14 +92,14 @@
         riquadro.addEventListener('mouseenter', () => {
           const img = riquadro.querySelector('.servizio-img6');
           if (img) {
-            img.src = "/sites/default/files/Risorsa%2040%201(1).png";
+            img.src = "/assets/sites/default/files/Risorsa%2040%201(1).png";
           }
         });
 
         riquadro.addEventListener('mouseleave', () => {
           const img = riquadro.querySelector('.servizio-img6');
           if (img) {
-            img.src = "/sites/default/files/Risorsa%2040%201.png";
+            img.src = "/assets/sites/default/files/Risorsa%2040%201.png";
           }
         });
       });
