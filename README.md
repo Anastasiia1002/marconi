@@ -15,3 +15,5 @@ python3 -m http.server 8080
 
 Італійська версія: http://127.0.0.1:8080/it/  
 Англійська версія: http://127.0.0.1:8080/en/
+
+Опублікований сайт: https://anastasiia1002.github.io/marconi/
